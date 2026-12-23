@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7fc">
+  <meta name="description" content="Discover nearby people, communities, and activities around your passions.">
+  <title>PassionConnect — Your community starts here</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="app.css">
+  <link rel="stylesheet" href="app-overrides.css">
+  <script src="app.js" defer></script>
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+</head>
+<body class="app-body">
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home" aria-label="PassionConnect home"><span class="brand-mark"><i data-lucide="sparkles"></i></span><span>Passion<span>Connect</span></span></a>
+      <div class="sidebar-label">MENU</div>
+      <nav class="side-nav" aria-label="Application navigation">
+        <button class="side-link is-active" data-view="home"><i data-lucide="house"></i><span>Home</span></button>
+        <button class="side-link" data-view="discover"><i data-lucide="compass"></i><span>Discover People</span><span class="side-count">20</span></button>
+        <button class="side-link" data-view="nearby"><i data-lucide="map-pin"></i><span>Nearby People</span></button>
+        <button class="side-link" data-view="community"><i data-lucide="users-round"></i><span>Community</span></button>
+        <button class="side-link" data-view="my-profile"><i data-lucide="user-round"></i><span>My Profile</span></button>
+      </nav>
+      <div class="sidebar-card"><div class="sidebar-card-icon"><i data-lucide="sparkles"></i></div><strong>Your people are out there.</strong><p>Small shared interests can lead to big things.</p><button data-view="discover">Explore people <i data-lucide="arrow-right"></i></button></div>
+      <div class="sidebar-bottom"><span class="sidebar-avatar" id="sidebar-avatar">A</span><span class="sidebar-user"><strong id="sidebar-name">Alex Demo</strong><small>Free member</small></span><button class="sidebar-logout" id="sidebar-logout" aria-label="Log out"><i data-lucide="log-out"></i></button></div>
+    </aside>
+    <section class="main-column">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobile-menu" aria-label="Open navigation" aria-expanded="false"><i data-lucide="menu"></i></button>
+        <div class="breadcrumb"><span>PassionConnect</span><i data-lucide="chevron-right"></i><strong id="page-title">Home</strong></div>
+        <label class="global-search"><i data-lucide="search"></i><input id="global-search" type="search" placeholder="Search people, passions, communities..." aria-label="Search PassionConnect"><kbd>⌘ K</kbd></label>
+        <div class="top-actions"><div class="notification-wrap"><button id="notification-button" class="icon-button" aria-label="Notifications"><i data-lucide="bell"></i><span class="notification-dot" id="notification-dot"></span></button><div class="notification-popover" id="notification-popover" hidden><div class="popover-heading"><strong>Notifications</strong><button id="clear-notifications">Clear</button></div><div id="notification-list"></div></div></div><div class="top-user"><span class="top-avatar" id="top-avatar">A</span><span class="top-user-name" id="top-name">Alex Demo</span><button class="top-logout" id="top-logout">Log out</button></div></div>
+      </header>
+      <main class="view-area" id="view-area" tabindex="-1"></main>
+      <nav class="mobile-nav" aria-label="Mobile application navigation"><button class="is-active" data-view="home"><i data-lucide="house"></i><span>Home</span></button><button data-view="discover"><i data-lucide="compass"></i><span>Discover</span></button><button data-view="nearby"><i data-lucide="map-pin"></i><span>Nearby</span></button><button data-view="community"><i data-lucide="users-round"></i><span>Community</span></button><button data-view="my-profile"><i data-lucide="user-round"></i><span>Profile</span></button></nav>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"><i data-lucide="check-circle-2"></i><span id="toast-message"></span></div>
+</body>
+</html>
